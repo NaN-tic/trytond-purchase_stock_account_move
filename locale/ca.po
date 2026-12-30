@@ -45,3 +45,15 @@ msgstr "Usuari modificació"
 msgctxt "model:purchase.configuration.company,name:"
 msgid "Purchase Configuration by Company"
 msgstr "Configuració de compres per empresa"
+
+msgctxt "field:account.move.line,purchase_line:"
+msgid "Purchase Line"
+msgstr "Línia de compra"
+
+msgctxt "field:purchase.line,analytic_required:"
+msgid "Require Analytics"
+msgstr "Requereix comptabilitat analítica"
+
+msgctxt "model:purchase.configuration.company,string:"
+msgid "Purchase Configuration Company"
+msgstr "Configuració de compres per empresa"
